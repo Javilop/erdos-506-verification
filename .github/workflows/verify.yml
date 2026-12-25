@@ -1,0 +1,28 @@
+name: Verify Erdős 506
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+      - name: Check out verification files
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - name: Install pinned Lean release
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl --retry 4 -fsSL -o lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.30.0/lean-4.30.0-linux.tar.zst
+          echo "4dad74141c2c119ca1aa626656be83b8e14238afba97271fd7bf1eb3f081b319  lean.tar.zst" | sha256sum -c -
+          tar --zstd -xf lean.tar.zst
+          rm lean.tar.zst
+          echo "$RUNNER_TEMP/lean-4.30.0-linux/bin" >> "$GITHUB_PATH"
+      - name: Check pins and statement, build with lake, audit axioms
+        run: python3 -u verify.py

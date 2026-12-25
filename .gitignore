@@ -1,0 +1,5 @@
+.work/
+__pycache__/
+*.pyc
+*.olean
+.DS_Store

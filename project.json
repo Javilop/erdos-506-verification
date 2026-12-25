@@ -1,0 +1,76 @@
+{
+  "number": 506,
+  "repo": "rafalwronapl/erdos506-review-package-2026-08-16",
+  "subdir": "formalization",
+  "commit": "f647646e77e48c10cf7928d5203214b520537506",
+  "lean_version": "4.30.0",
+  "lean_commit": "d024af099ca4bf2c86f649261ebf59565dc8c622",
+  "mathlib": "c5ea00351c28e24afc9f0f84379aa41082b1188f",
+  "packages": [
+    {
+      "name": "mathlib",
+      "url": "https://github.com/leanprover-community/mathlib4",
+      "rev": "c5ea00351c28e24afc9f0f84379aa41082b1188f"
+    },
+    {
+      "name": "plausible",
+      "url": "https://github.com/leanprover-community/plausible",
+      "rev": "a456461b368b71d2accd95234832cd9c174b5437"
+    },
+    {
+      "name": "LeanSearchClient",
+      "url": "https://github.com/leanprover-community/LeanSearchClient",
+      "rev": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843"
+    },
+    {
+      "name": "importGraph",
+      "url": "https://github.com/leanprover-community/import-graph",
+      "rev": "515cf9d0c00ece5e661f6de4326a53dedc1e8ea1"
+    },
+    {
+      "name": "proofwidgets",
+      "url": "https://github.com/leanprover-community/ProofWidgets4",
+      "rev": "a84b3e2475d5c5ab979567b1ad8aea21b764bcf8"
+    },
+    {
+      "name": "aesop",
+      "url": "https://github.com/leanprover-community/aesop",
+      "rev": "558915ae105bfd8074e22d597613d1961822adc2"
+    },
+    {
+      "name": "Qq",
+      "url": "https://github.com/leanprover-community/quote4",
+      "rev": "a6e6c34c4ef182f83b219a3a5a385f51f44bdc4c"
+    },
+    {
+      "name": "batteries",
+      "url": "https://github.com/leanprover-community/batteries",
+      "rev": "32dc18cde3684679f3c003de608743b57498c56f"
+    },
+    {
+      "name": "Cli",
+      "url": "https://github.com/leanprover/lean4-cli",
+      "rev": "6b907cf12b2e445ccb7c24bc208ef04a1f39e84c"
+    }
+  ],
+  "root": "Erdos506",
+  "modules": 421,
+  "author_reports": 68,
+  "fc_commit": "15bd5c6c7ce128f62e04c2862108ca4358e4c0e3",
+  "fc_files": {
+    "FormalConjectures/ErdosProblems/506.lean": "f566535b80c28874bdf95e96023e219eacfb91fb6c83b0e8f28b831443f350f5",
+    "FormalConjecturesForMathlib/Geometry/2d.lean": "25fc40c6b50c96fc8ea8bf8496ea9034344645ca00520a2b45fa0ba4bb87935c"
+  },
+  "reports": [
+    "Erdos506.erdos_506",
+    "Erdos506.numCircles_pointSet_eq_circleCount",
+    "Erdos506.V1.circleCount_ge_v1Target",
+    "Erdos506.V1.exists_v1_extremizer",
+    "FC506.answer_eq_v1Target",
+    "FC506.answer_of_nine_le",
+    "FC506.answer_values",
+    "FC506.erdos_506",
+    "FC506.erdos_506_large_n"
+  ],
+  "controls": 4
+}

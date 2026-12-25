@@ -1,0 +1,14 @@
+Erdős 506. Review files by Javi Lopez, prepared with Claude Opus 5.5 (Anthropic), 2026.
+
+The definition `numCircles` and the theorem statements in Review506.lean are adapted from
+Formal Conjectures (Apache License 2.0), copyright 2026 The Formal Conjectures Authors.
+The notation ℝ² is written out, the open answer is filled in and the namespace has changed.
+https://github.com/google-deepmind/formal-conjectures/blob/15bd5c6c7ce128f62e04c2862108ca4358e4c0e3/FormalConjectures/ErdosProblems/506.lean
+https://github.com/google-deepmind/formal-conjectures/blob/15bd5c6c7ce128f62e04c2862108ca4358e4c0e3/FormalConjecturesForMathlib/Geometry/2d.lean
+
+The Lean proof is by Rafał Wrona (Apache License 2.0). It is fetched at build time and is not
+redistributed here.
+https://github.com/rafalwronapl/erdos506-review-package-2026-08-16/tree/f647646e77e48c10cf7928d5203214b520537506
+
+The license in this repository is for the review files. It grants no additional
+rights over code or mathematics fetched from external repositories.
